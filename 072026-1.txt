@@ -4,3 +4,4 @@
  2nd commit start here
 branch1 commit start here
 branch1 commit start here-cmd merge
+branch1 commit start here-cmd2 merge
