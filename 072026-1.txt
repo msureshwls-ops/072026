@@ -5,3 +5,4 @@
 branch1 commit start here
 branch1 commit start here-cmd merge
 branch1 commit start here-cmd2 merge
+test ssh from git bash
